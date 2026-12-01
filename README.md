@@ -57,6 +57,7 @@ ProgettoNevegal/
 * **Scala di Valutazione**: Voti da 1 a 10 assegnati secondo la [Rubrica di Valutazione GPOI](docs/rubrica-valutazione-gpoi.md).
 * **Documenti di Riferimento**:
   * [Pianificazione Dettagliata dei 4 Sprint](docs/pianificazione-sprint.md)
+  * [Piano Operativo di Lezione — Sprint 2](docs/piano-lezione-sprint2.md)
   * [Rubrica di Valutazione Docente](docs/rubrica-valutazione-gpoi.md)
   * [Modello Report di Sprint per gli Studenti](docs/templates/template-report-sprint.md)
 
