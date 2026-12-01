@@ -1,188 +1,291 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rifugi, malghe e gastronomia tradizionale sul Monte Nevegal: sapori bellunesi, formaggio Schiz, polenta e accoglienza d'alta quota.">
-  <title>Rifugi, Malghe &amp; Sapori Tipici - Monte Nevegal</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rifugi, malghe e gastronomia tradizionale sul Monte Nevegal: sapori bellunesi, formaggio Schiz, polenta e accoglienza d'alta quota.">
+    <title>Rifugi, Malghe &amp; Sapori Tipici - Monte Nevegal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- REGOLE DI STILE COORDINATE CON I SAPORI TIPICI -->
+    <style>
+        /* Garantisce che i margini interni non allarghino la pagina del sito */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        /* L'AREA ROSSA DEL TUO SCHEMA: sfondo grigio chiaro e bordo rosso scuro */
+        section.area-rossa-rifugi {
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #f0f0f0;
+            border: 2px solid #c4d1c4;
+            border-radius: 30px;
+            padding: 25px;
+            overflow: hidden;
+        }
+        section.area-rossa-rifugi > h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-size: 1.3rem;
+            color: #444;
+            letter-spacing: 1px;
+        }
+        /* IL CONTENITORE DELLE SCHEDE: permette il movimento orizzontale */
+        nav.area-movimento-orizzontale {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding-bottom: 20px;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+        /* LE SCHEDE ADATTATE ESATTAMENTE ALLO STILE DEI SAPORI TIPICI */
+        .scheda-rifugio-custom {
+            flex: 0 0 280px;
+            background-color: #f4f6f4;
+            border: 1px solid #dce2dc;
+            border-top: 5px solid #2d6a4f;
+            border-radius: 4px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 250px;
+        }
+        /* Titolo interno coordinato con lo stile dei piatti */
+        .scheda-rifugio-custom h3 {
+            margin: 0 0 12px 0;
+            font-size: 1.2rem;
+            color: #8c4a1e;
+            font-weight: bold;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        /* Testi interni con definizioni */
+        .scheda-rifugio-custom p {
+            margin: 6px 0;
+            font-size: 0.9rem;
+            color: #333;
+            line-height: 1.4;
+        }
+        .scheda-rifugio-custom strong {
+            color: #1e5631;
+            display: inline-block;
+            min-width: 80px;
+        }
+        /* La scritta "info" in basso a destra dentro la scheda */
+        .info-label {
+            text-align: right;
+            font-size: 0.85rem;
+            color: #777;
+            font-weight: bold;
+            margin-top: auto;
+            padding-top: 10px;
+        }
+        /* LA BARRA DI SCORRIMENTO PERSONALIZZATA (In basso all'area rossa) */
+        nav.area-movimento-orizzontale::-webkit-scrollbar {
+            height: 12px;
+        }
+        nav.area-movimento-orizzontale::-webkit-scrollbar-track {
+            background: #e0e0e0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        nav.area-movimento-orizzontale::-webkit-scrollbar-thumb {
+            background: #000000;
+            border-radius: 6px;
+        }
+        nav.area-movimento-orizzontale::-webkit-scrollbar-thumb:hover {
+            background: #333333;
+        }
+    </style>
 </head>
 <body>
-  <a href="#contenuto-principale" class="salto-contenuto">Vai al contenuto principale</a>
-
-  <header>
-    <h1>Portale Monte Nevegal</h1>
-    <p>Ospitalità d'alta quota, tradizione casearia bellunese e cucina tipica delle Prealpi.</p>
-    <nav aria-label="Navigazione principale">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="sentieri.html">Sentieri</a></li>
-        <li><a href="sport.html">Sport</a></li>
-        <li><a href="rifugi.html">Rifugi</a></li>
-        <li><a href="info.html">Info Utili</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="contenuto-principale">
-    <section>
-      <header>
-        <h2>Accoglienza e Tradizione Culinaria</h2>
-        <p>A cura del Feature Team 3: Kevin Curto, Francesco Bonetto (Rifugi Alpini &amp; Valorizzazione Enogastronomica)</p>
-      </header>
-      <figure>
-        <img src="img/malga-rifugio-visentin.jpg" alt="Tipica malga alpina in pietra e legno immersa nei pascoli del Nevegal con tavoli all'aperto" width="800" height="500">
-        <figcaption>Malga tradizionale d'alpeggio con vista panoramica sulle vette dolomitiche e produzione di formaggi a km zero.</figcaption>
-      </figure>
-      <p>
-        I rifugi e le malghe del Monte Nevegal costituiscono il cuore dell'identità alpina bellunese. Qui l'allevamento estivo dei bovini si fonde con una cultura gastronomica antica, basata su materie prime genuine, formaggi freschi di malga e piatti caldi corroboranti dopo una camminata lungo i sentieri o una discesa in mountain bike.
-      </p>
-    </section>
-
-    <section aria-labelledby="elenco-rifugi">
-      <header>
-        <h2 id="elenco-rifugi">Rifugi e Punti Ristoro in Quota</h2>
-        <p>Caratteristiche, quota altimetrica e periodo di apertura delle strutture.</p>
-      </header>
-      <table>
-        <caption>Riepilogo Strutture Ricettive e Rifugi del Monte Nevegal</caption>
-        <thead>
-          <tr>
-            <th scope="col">Struttura</th>
-            <th scope="col">Quota s.l.m.</th>
-            <th scope="col">Apertura</th>
-            <th scope="col">Posti Letto</th>
-            <th scope="col">Specialità della Casa</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Rifugio Col Visentin (V. De Luca)</th>
-            <td>1.763 m</td>
-            <td>Annuale nei weekend / Continuativa estiva</td>
-            <td>24</td>
-            <td>Spezzatino di capriolo con polenta macinata a pietra</td>
-          </tr>
-          <tr>
-            <th scope="row">Rifugio Bristot</th>
-            <td>1.616 m</td>
-            <td>Stagionale estiva e invernale</td>
-            <td>15</td>
-            <td>Gnocchi di malga con ricotta affumicata e dolci fatti in casa</td>
-          </tr>
-          <tr>
-            <th scope="row">Rifugio Brigata Cadore</th>
-            <td>1.617 m</td>
-            <td>Giugno – Ottobre</td>
-            <td>18</td>
-            <td>Canederli in brodo e spezzatino ai finferli</td>
-          </tr>
-          <tr>
-            <th scope="row">Malga Faverghera</th>
-            <td>1.510 m</td>
-            <td>Giugno – Settembre</td>
-            <td>Ristoro d'alpeggio</td>
-            <td>Tosella alla piastra con burro di malga e formaggio fresco</td>
-          </tr>
-          <tr>
-            <th scope="row">Malga Toront</th>
-            <td>1.450 m</td>
-            <td>Maggio – Settembre</td>
-            <td>Agriturismo ristoro</td>
-            <td>Formaggio Schiz scottato con funghi porcini e polenta</td>
-          </tr>
-          <tr>
-            <th scope="row">Ristoro La Grava</th>
-            <td>1.200 m</td>
-            <td>Stagionale estiva e invernale</td>
-            <td>Ristorante con terrazza</td>
-            <td>Pastin bellunese alla piastra con formaggio fuso del Nevegal</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="griglia-contenuti" aria-labelledby="sapori-delle-dolomiti">
-      <header>
-        <h2 id="sapori-delle-dolomiti">I Sapori Tipici del Territorio Bellunese</h2>
-        <p>I piatti imperdibili della cucina tradizionale montano-pastorale.</p>
-      </header>
-
-      <article>
-        <h3>Lo Schiz Bellunese</h3>
-        <p>
-          Formaggio freschissimo a pasta tenera, tipico della provincia di Belluno. Viene cotto alla piastra con una noce di burro montano o latte fresco, accompagnato tradizionalmente dalla polenta calda.
-        </p>
-        <dl>
-          <dt>Caratteristica:</dt>
-          <dd>Non salato alla cagliata, consistenza morbida</dd>
-          <dt>Abbinamento:</dt>
-          <dd>Polenta di mais Sponcio locale</dd>
-        </dl>
-      </article>
-
-      <article>
-        <h3>Il Pastin Tradizionale</h3>
-        <p>
-          Impasto a base di carne tritata di manzo e maiale, speziata con aglio, sale, pepe e vino bianco, cucinata alla griglia. Piatto forte delle sagre d'alpeggio e delle soste nei rifugi.
-        </p>
-        <dl>
-          <dt>Origine:</dt>
-          <dd>Valbelluna e conca di Belluno</dd>
-          <dt>Consumo tipico:</dt>
-          <dd>Panino del rifugio o secondo piatto caldo</dd>
-        </dl>
-      </article>
-
-      <article>
-        <h3>Formaggio Nevegal &amp; Burro di Malga</h3>
-        <p>
-          Formaggio semiduro ottenuto da latte crudo proveniente dai pascoli di quota. Si distingue per note erbacee aromatiche dovute alla flora variegata dei pascoli della riserva alpina.
-        </p>
-        <dl>
-          <dt>Stagionatura:</dt>
-          <dd>Da 2 a 12 mesi</dd>
-          <dt>Certificazione:</dt>
-          <dd>Prodotto agroalimentare tradizionale (PAT)</dd>
-        </dl>
-      </article>
-    </section>
-
-    <aside aria-labelledby="prenotazioni-rifugi">
-      <h2 id="prenotazioni-rifugi">Consigli per il Pernottamento e le Soste</h2>
-      <p>
-        Durante i mesi di luglio e agosto e nei weekend invernali di innevamento è vivamente consigliata la prenotazione telefonica preventiva sia per il servizio ristorante sia per il pernottamento in cuccetta (obbligo del sacco lenzuolo).
-      </p>
-    </aside>
-  </main>
-
-  <footer>
-    <section aria-labelledby="titolo-footer-rifugi">
-      <h2 id="titolo-footer-rifugi">Riferimenti Tecnici e Contatti Rifugi</h2>
-      <article>
-        <h3>Feature Team 3 - Rifugi</h3>
-        <p>Ultima verifica orari d'alpeggio: <time datetime="2026-10-13">13 ottobre 2026</time>.</p>
-        <p>Classe 5ITB - Progetto GPOI Nevegal.</p>
-      </article>
-      <article>
-        <h3>Guide Correlate</h3>
-        <nav aria-label="Navigazione secondaria del piè di pagina">
-          <ul>
-            <li><a href="sentieri.html">Sentieri</a></li>
-            <li><a href="sport.html">Sport</a></li>
-            <li><a href="info.html">Info Utili</a></li>
-          </ul>
+    <a href="#contenuto-principale" class="salto-contenuto">Vai al contenuto principale</a>
+    <header>
+        <h1>Portale Monte Nevegal</h1>
+        <p>Ospitalità d'alta quota, tradizione casearia bellunese e cucina tipica delle Prealpi.</p>
+        <nav aria-label="Navigazione principale">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sentieri.html">Sentieri</a></li>
+                <li><a href="sport.html">Sport</a></li>
+                <li><a href="rifugi.html">Rifugi</a></li>
+                <li><a href="info.html">Info Utili</a></li>
+            </ul>
         </nav>
-      </article>
-      <article>
-        <h3>Consorzio Alpe del Nevegal</h3>
-        <address>
-          Piazzale del Nevegal<br>
-          32100 Belluno (BL)<br>
-          Email: ristoro@nevegal.example.it
-        </address>
-      </article>
-    </section>
-  </footer>
+    </header>
+
+    <main id="contenuto-principale">
+        <section>
+            <header>
+                <h2>Accoglienza e Tradizione Culinaria</h2>
+                <p>A cura del Feature Team 3: Kevin Curto, Francesco Bonetto (Rifugi Alpini &amp; Valorizzazione Enogastronomica)</p>
+            </header>
+            <figure>
+                <img src="img/Malga.webp" alt="Tipica malga alpina in pietra e legno immersa nei pascoli del Nevegal con tavoli all'aperto" width="800" height="500">
+                <figcaption>Malga tradizionale d'alpeggio con vista panoramica sulle vette dolomitiche e produzione di formaggi a km zero.</figcaption>
+            </figure>
+            <p>
+                I rifugi e le malghe del Monte Nevegal costituiscono il cuore dell'identità alpina bellunese. 
+                Qui l'allevamento estivo dei bovini si fonde con una cultura gastronomica antica, basata su materie prime genuine, 
+                formaggi freschi di malga e piatti caldi corroboranti dopo una camminata lungo i sentieri o una discesa in mountain bike.
+            </p>
+        </section>
+
+        <!-- SEZIONE ELENCO MODIFICATA SENZA DIV E SPAN -->
+        <section aria-labelledby="elenco-rifugi" style="padding: 0 10px;">
+            <!-- BLOCCO CONTENITORE GENERALE (AREA ROSSA) CONVERTITO IN SECTION -->
+            <section class="area-rossa-rifugi">
+                <h2 id="elenco-rifugi">Lista orizzontale dei rifugi</h2>
+                <!-- AREA DI MOVIMENTO DELLE SCHEDE CONVERTITA IN NAV -->
+                <nav class="area-movimento-orizzontale" aria-label="Elenco scorrevole dei rifugi">
+                    <!-- RIFUGIO 1 -->
+                    <article class="scheda-rifugio-custom">
+                        <h3>Rifugio Col Visentin</h3>
+                        <p><strong>Quota:</strong> 1.763 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> Annuale / Estiva</p>
+                        <p><strong>Specialità:</strong> Spezzatino di capriolo e polenta</p>
+                        <p class="info-label">info</p>
+                    </article>
+
+                    <!-- RIFUGIO 2 -->
+                    <article class="scheda-rifugio-custom">
+                        <h3>Rifugio Bristot</h3>
+                        <p><strong>Quota:</strong> 1.616 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> Stagionale</p>
+                        <p><strong>Specialità:</strong> Gnocchi di malga con ricotta</p>
+                        <p class="info-label">info</p>
+                    </article>
+
+                    <!-- RIFUGIO 3 -->
+                    <article class="scheda-rifugio-custom">
+                        <h3>Rifugio Brigata Cadore</h3>
+                        <p><strong>Quota:</strong> 1.617 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> Giugno – Ottobre</p>
+                        <p><strong>Specialità:</strong> Canederli in brodo</p>
+                        <p class="info-label">info</p>
+                    </article>
+
+                    <!-- RIFUGIO 4 -->
+                    <article class="scheda-rifugio-custom">
+                        <h3>Malga Faverghera</h3>
+                        <p><strong>Quota:</strong> 1.510 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> Giugno – Settembre</p>
+                        <p><strong>Specialità:</strong> Tosella alla piastra</p>
+                        <p class="info-label">info</p>
+                    </article>
+
+                    <!-- RIFUGIO 5 -->
+                    <article class="scheda-rifugio-custom">
+                        <h3>Malga Toront</h3>
+                        <p><strong>Quota:</strong> 1.450 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> Maggio – Settembre</p>
+                        <p><strong>Specialità:</strong> Formaggio Schiz e porcini</p>
+                        <p class="info-label">info</p>
+                    </article>
+
+                    <!-- RIFUGIO 6 -->
+                    <article class="scheda-rifugio-custom">
+                        <h3>Ristoro La Grava</h3>
+                        <p><strong>Quota:</strong> 1.200 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> Stagionale</p>
+                        <p><strong>Specialità:</strong> Pastin bellunese alla piastra</p>
+                        <p class="info-label">info</p>
+                    </article>
+                </nav>
+            </section>
+        </section>
+
+        <section class="griglia-contenuti" aria-labelledby="sapori-delle-dolomiti">
+            <header>
+                <h2 id="sapori-delle-dolomiti">I Sapori Tipici del Territorio Bellunese</h2>
+                <p>I piatti imperdibili della cucina tradizionale montano-pastorale.</p>
+            </header>
+            <article>
+                <h3>Lo Schiz Bellunese</h3>
+                <p>
+                    Formaggio freschissimo a pasta tenera, tipico della provincia di Belluno. 
+                    Viene cotto alla piastra con una noce di burro montano o latte fresco, accompagnato tradizionalmente dalla polenta calda.
+                </p>
+                <dl>
+                    <dt>Caratteristica:</dt>
+                    <dd>Non salato alla cagliata, consistenza morbida</dd>
+                    <dt>Abbinamento:</dt>
+                    <dd>Polenta di mais Sponcio locale</dd>
+                </dl>
+            </article>
+            <article>
+                <h3>Il Pastin Tradizionale</h3>
+                <p>
+                    Impasto a base di carne tritata di manzo e maiale, speziata con aglio, sale, pepe e vino bianco, cucinata alla griglia. 
+                    Piatto forte delle sagre d'alpeggio e delle soste nei rifugi.
+                </p>
+                <dl>
+                    <dt>Origine:</dt>
+                    <dd>Valbelluna e conca di Belluno</dd>
+                    <dt>Consumo tipico:</dt>
+                    <dd>Panino del rifugio o secondo piatto caldo</dd>
+                </dl>
+            </article>
+            <article>
+                <h3>Formaggio Nevegal &amp; Burro di Malga</h3>
+                <p>
+                    Formaggio semiduro ottenuto da latte crudo proveniente dai pascoli di quota. 
+                    Si distingue per note erbacee aromatiche dovute alla flora variegata dei pascoli della riserva alpina.
+                </p>
+                <dl>
+                    <dt>Stagionatura:</dt>
+                    <dd>Da 2 a 12 mesi</dd>
+                    <dt>Certificazione:</dt>
+                    <dd>Prodotto agroalimentare tradizionale (PAT)</dd>
+                </dl>
+            </article>
+        </section>
+
+        <aside aria-labelledby="prenotazioni-rifugi">
+            <h2 id="prenotazioni-rifugi">Consigli per il Pernottamento e le Soste</h2>
+            <p>
+                Durante i mesi di luglio e agosto e nei weekend invernali di innevamento è vivamente consigliata la prenotazione telefonica preventiva 
+                sia per il servizio ristorante sia per il pernottamento in cuccetta (obbligo del sacco lenzuolo).
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <section aria-labelledby="titolo-footer-rifugi">
+            <h2 id="titolo-footer-rifugi">Riferimenti Tecnici e Contatti Rifugi</h2>
+            <article>
+                <h3>Feature Team 3 - Rifugi</h3>
+                <p>Ultima verifica orari d'alpeggio: <time datetime="2026-10-13">13 ottobre 2026</time>.</p>
+                <p>Classe 5ITB - Progetto GPOI Nevegal.</p>
+            </article>
+            <article>
+                <h3>Guide Correlate</h3>
+                <nav aria-label="Navigazione secondaria del piè di pagina">
+                    <ul>
+                        <li><a href="sentieri.html">Sentieri</a></li>
+                        <li><a href="sport.html">Sport</a></li>
+                        <li><a href="info.html">Info Utili</a></li>
+                    </ul>
+                </nav>
+            </article>
+            <article>
+                <h3>Consorzio Alpe del Nevegal</h3>
+                <address>
+                    Piazzale del Nevegal<br>
+                    32100 Belluno (BL)<br>
+                    Email: ristoro@nevegal.example.it
+                </address>
+            </article>
+        </section>
+    </footer>
 </body>
 </html>
