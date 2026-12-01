@@ -208,18 +208,36 @@ p {
 /* Griglia per Articoli informativi */
 section.griglia-contenuti {
   display: grid;
+  grid-template-columns: 1fr;
   gap: var(--spaziatura-md);
 }
 
-section.griglia-contenuti > header {
+section.griglia-contenuti > header,
+section.griglia-contenuti > p {
   grid-column: 1 / -1;
 }
 
 @media (min-width: 768px) {
-  section.griglia-contenuti {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  section.griglia-contenuti article {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    column-gap: var(--spaziatura-lg);
+    align-items: start;
+  }
+
+  section.griglia-contenuti article h3,
+  section.griglia-contenuti article h4,
+  section.griglia-contenuti article a {
+    grid-column: 1;
+  }
+
+  section.griglia-contenuti article dl {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    margin: 0;
   }
 }
+
 
 article {
   background-color: var(--colore-superficie-alt);
