@@ -16,7 +16,7 @@
             overflow-x: hidden;
         }
         section.area-rossa-rifugi {
-            width: 100%;
+            width: calc(100% - 20px);
             max-width: 1200px;
             margin: 20px auto;
             background-color: #f0f0f0;
@@ -33,18 +33,23 @@
             color: #444;
             letter-spacing: 1px;
         }
-        section.area-movimento-orizzontale {
+        ul.area-movimento-orizzontale {
             display: flex;
-            align-items: flex-start;
+            align-items: stretch;
             gap: 20px;
+            list-style: none;
+            margin: 0;
+            padding: 0 0 20px 0;
             overflow-x: auto;
             overflow-y: hidden;
-            padding-bottom: 20px;
             scroll-behavior: smooth;
-            -webkit-overflow-scrolling: touch;
+        }
+        ul.area-movimento-orizzontale > li {
+            flex: 0 0 280px;
+            display: flex;
         }
         .scheda-rifugio-custom {
-            flex: 0 0 280px;
+            width: 100%;
             background-color: #f4f6f4;
             border: 1px solid #dce2dc;
             border-top: 5px solid #2d6a4f;
@@ -81,7 +86,7 @@
         .scheda-rifugio-custom summary.info-label {
             text-align: right;
             font-size: 0.85rem;
-            color: #777;
+            color: #555555;
             font-weight: bold;
             cursor: pointer;
             list-style: none;
@@ -106,19 +111,19 @@
             line-height: 1.4;
             margin-top: 6px;
         }
-        section.area-movimento-orizzontale::-webkit-scrollbar {
+        ul.area-movimento-orizzontale::-webkit-scrollbar {
             height: 12px;
         }
-        section.area-movimento-orizzontale::-webkit-scrollbar-track {
+        ul.area-movimento-orizzontale::-webkit-scrollbar-track {
             background: #e0e0e0;
             border-radius: 6px;
             border: 1px solid #ccc;
         }
-        section.area-movimento-orizzontale::-webkit-scrollbar-thumb {
+        ul.area-movimento-orizzontale::-webkit-scrollbar-thumb {
             background: #8c4a1e;
             border-radius: 6px;
         }
-        section.area-movimento-orizzontale::-webkit-scrollbar-thumb:hover {
+        ul.area-movimento-orizzontale::-webkit-scrollbar-thumb:hover {
             background: #333333;
         }
     </style>
@@ -146,7 +151,7 @@
                 <p>A cura del Feature Team 3: Kevin Curto, Francesco Bonetto (Rifugi Alpini &amp; Valorizzazione Enogastronomica)</p>
             </header>
             <figure>
-                <img src="img/malga.jpg" alt="Tipica malga alpina in pietra e legno immersa nei pascoli del Nevegal con tavoli all'aperto" width="800" height="500">
+                <img src="img/malga-rifugio-visentin.jpg" alt="Tipica malga alpina in pietra e legno immersa nei pascoli del Nevegal con tavoli all'aperto" width="800" height="500">
                 <figcaption>Malga tradizionale d'alpeggio con vista panoramica sulle vette dolomitiche e produzione di formaggi a km zero.</figcaption>
             </figure>
             <p>
@@ -156,10 +161,10 @@
             </p>
         </section>
 
-        <section aria-labelledby="elenco-rifugi" style="padding: 0 10px;">
-            <section class="area-rossa-rifugi">
-                <h2 id="elenco-rifugi">Lista Rifugi</h2>
-                <section class="area-movimento-orizzontale" aria-label="Elenco scorrevole dei rifugi">
+        <section class="area-rossa-rifugi" aria-labelledby="elenco-rifugi">
+            <h2 id="elenco-rifugi">Lista Rifugi</h2>
+            <ul class="area-movimento-orizzontale">
+                <li>
                     <article class="scheda-rifugio-custom">
                         <h3>Rifugio Col Visentin</h3>
                         <p><strong>Quota:</strong> 1.763 m s.l.m.</p>
@@ -175,7 +180,8 @@
                             </address>
                         </details>
                     </article>
-
+                </li>
+                <li>
                     <article class="scheda-rifugio-custom">
                         <h3>Rifugio Bristot</h3>
                         <p><strong>Quota:</strong> 1.616 m s.l.m.</p>
@@ -191,7 +197,8 @@
                             </address>
                         </details>
                     </article>
-
+                </li>
+                <li>
                     <article class="scheda-rifugio-custom">
                         <h3>Rifugio Brigata Cadore</h3>
                         <p><strong>Quota:</strong> 1.615 m s.l.m.</p>
@@ -206,7 +213,8 @@
                             </address>
                         </details>
                     </article>
-
+                </li>
+                <li>
                     <article class="scheda-rifugio-custom">
                         <h3>Malga Faverghera</h3>
                         <p><strong>Quota:</strong> 1.550 m s.l.m.</p>
@@ -221,7 +229,8 @@
                             </address>
                         </details>
                     </article>
-
+                </li>
+                <li>
                     <article class="scheda-rifugio-custom">
                         <h3>Malga Toront</h3>
                         <p><strong>Quota:</strong> 1.400 m s.l.m.</p>
@@ -236,7 +245,8 @@
                             </address>
                         </details>
                     </article>
-
+                </li>
+                <li>
                     <article class="scheda-rifugio-custom">
                         <h3>Ristoro La Grava</h3>
                         <p><strong>Quota:</strong> 1.200 m s.l.m.</p>
@@ -252,8 +262,8 @@
                             </address>
                         </details>
                     </article>
-                </section>
-            </section>
+                </li>
+            </ul>
         </section>
 
         <section class="griglia-contenuti" aria-labelledby="sapori-delle-dolomiti">
@@ -312,4 +322,32 @@
     </main>
 
     <footer>
-        <section aria-labelledby="titolo-footer-rif
+        <section aria-labelledby="titolo-footer-rifugi">
+            <h2 id="titolo-footer-rifugi">Riferimenti Tecnici e Contatti Rifugi</h2>
+            <article>
+                <h3>Feature Team 3 - Rifugi</h3>
+                <p>Ultima verifica orari d'alpeggio: <time datetime="2026-10-13">13 ottobre 2026</time>.</p>
+                <p>Classe 5ITB - Progetto GPOI Nevegal.</p>
+            </article>
+            <article>
+                <h3>Guide Correlate</h3>
+                <nav aria-label="Navigazione secondaria del piè di pagina">
+                    <ul>
+                        <li><a href="sentieri.html">Sentieri</a></li>
+                        <li><a href="sport.html">Sport</a></li>
+                        <li><a href="info.html">Info Utili</a></li>
+                    </ul>
+                </nav>
+            </article>
+            <article>
+                <h3>Consorzio Alpe del Nevegal</h3>
+                <address>
+                    Piazzale del Nevegal<br>
+                    32100 Belluno (BL)<br>
+                    Sito: <a href="https://www.consorzionevegal.it" target="_blank" rel="noopener">www.consorzionevegal.it</a>
+                </address>
+            </article>
+        </section>
+    </footer>
+</body>
+</html>
