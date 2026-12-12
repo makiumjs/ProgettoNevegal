@@ -6,9 +6,7 @@
     <meta name="description" content="Rifugi, malghe e gastronomia tradizionale sul Monte Nevegal: sapori bellunesi, formaggio Schiz, polenta e accoglienza d'alta quota.">
     <title>Rifugi, Malghe &amp; Sapori Tipici - Monte Nevegal</title>
     <link rel="stylesheet" href="css/style.css">
-    <!-- REGOLE DI STILE COORDINATE CON I SAPORI TIPICI -->
     <style>
-        /* Garantisce che i margini interni non allarghino la pagina del sito */
         * {
             box-sizing: border-box;
         }
@@ -17,7 +15,6 @@
             padding: 0;
             overflow-x: hidden;
         }
-        /* L'AREA ROSSA DEL TUO SCHEMA: sfondo grigio chiaro e bordo rosso scuro */
         section.area-rossa-rifugi {
             width: 100%;
             max-width: 1200px;
@@ -36,9 +33,9 @@
             color: #444;
             letter-spacing: 1px;
         }
-        /* IL CONTENITORE DELLE SCHEDE: permette il movimento orizzontale */
-        nav.area-movimento-orizzontale {
+        section.area-movimento-orizzontale {
             display: flex;
+            align-items: flex-start;
             gap: 20px;
             overflow-x: auto;
             overflow-y: hidden;
@@ -46,7 +43,6 @@
             scroll-behavior: smooth;
             -webkit-overflow-scrolling: touch;
         }
-        /* LE SCHEDE ADATTATE ESATTAMENTE ALLO STILE DEI SAPORI TIPICI */
         .scheda-rifugio-custom {
             flex: 0 0 280px;
             background-color: #f4f6f4;
@@ -59,7 +55,6 @@
             justify-content: space-between;
             min-height: 250px;
         }
-        /* Titolo interno coordinato con lo stile dei piatti */
         .scheda-rifugio-custom h3 {
             margin: 0 0 12px 0;
             font-size: 1.2rem;
@@ -68,7 +63,6 @@
             border-bottom: none;
             padding-bottom: 0;
         }
-        /* Testi interni con definizioni */
         .scheda-rifugio-custom p {
             margin: 6px 0;
             font-size: 0.9rem;
@@ -80,29 +74,51 @@
             display: inline-block;
             min-width: 80px;
         }
-        /* La scritta "info" in basso a destra dentro la scheda */
-        .info-label {
+        .scheda-rifugio-custom details {
+            margin-top: auto;
+            padding-top: 10px;
+        }
+        .scheda-rifugio-custom summary.info-label {
             text-align: right;
             font-size: 0.85rem;
             color: #777;
             font-weight: bold;
-            margin-top: auto;
-            padding-top: 10px;
+            cursor: pointer;
+            list-style: none;
+            user-select: none;
         }
-        /* LA BARRA DI SCORRIMENTO PERSONALIZZATA (In basso all'area rossa) */
-        nav.area-movimento-orizzontale::-webkit-scrollbar {
+        .scheda-rifugio-custom summary.info-label::-webkit-details-marker {
+            display: none;
+        }
+        .scheda-rifugio-custom summary.info-label:hover,
+        .scheda-rifugio-custom details[open] summary.info-label {
+            color: #8c4a1e;
+            text-decoration: underline;
+        }
+        .scheda-rifugio-custom details[open] {
+            border-top: 1px dashed #c4d1c4;
+            margin-top: 12px;
+        }
+        .scheda-rifugio-custom address {
+            font-style: normal;
+            font-size: 0.85rem;
+            color: #333;
+            line-height: 1.4;
+            margin-top: 6px;
+        }
+        section.area-movimento-orizzontale::-webkit-scrollbar {
             height: 12px;
         }
-        nav.area-movimento-orizzontale::-webkit-scrollbar-track {
+        section.area-movimento-orizzontale::-webkit-scrollbar-track {
             background: #e0e0e0;
             border-radius: 6px;
             border: 1px solid #ccc;
         }
-        nav.area-movimento-orizzontale::-webkit-scrollbar-thumb {
-            background: #000000;
+        section.area-movimento-orizzontale::-webkit-scrollbar-thumb {
+            background: #8c4a1e;
             border-radius: 6px;
         }
-        nav.area-movimento-orizzontale::-webkit-scrollbar-thumb:hover {
+        section.area-movimento-orizzontale::-webkit-scrollbar-thumb:hover {
             background: #333333;
         }
     </style>
@@ -130,7 +146,7 @@
                 <p>A cura del Feature Team 3: Kevin Curto, Francesco Bonetto (Rifugi Alpini &amp; Valorizzazione Enogastronomica)</p>
             </header>
             <figure>
-                <img src="img/Malga.webp" alt="Tipica malga alpina in pietra e legno immersa nei pascoli del Nevegal con tavoli all'aperto" width="800" height="500">
+                <img src="img/malga.jpg" alt="Tipica malga alpina in pietra e legno immersa nei pascoli del Nevegal con tavoli all'aperto" width="800" height="500">
                 <figcaption>Malga tradizionale d'alpeggio con vista panoramica sulle vette dolomitiche e produzione di formaggi a km zero.</figcaption>
             </figure>
             <p>
@@ -140,67 +156,103 @@
             </p>
         </section>
 
-        <!-- SEZIONE ELENCO MODIFICATA SENZA DIV E SPAN -->
         <section aria-labelledby="elenco-rifugi" style="padding: 0 10px;">
-            <!-- BLOCCO CONTENITORE GENERALE (AREA ROSSA) CONVERTITO IN SECTION -->
             <section class="area-rossa-rifugi">
-                <h2 id="elenco-rifugi">Lista orizzontale dei rifugi</h2>
-                <!-- AREA DI MOVIMENTO DELLE SCHEDE CONVERTITA IN NAV -->
-                <nav class="area-movimento-orizzontale" aria-label="Elenco scorrevole dei rifugi">
-                    <!-- RIFUGIO 1 -->
+                <h2 id="elenco-rifugi">Lista Rifugi</h2>
+                <section class="area-movimento-orizzontale" aria-label="Elenco scorrevole dei rifugi">
                     <article class="scheda-rifugio-custom">
                         <h3>Rifugio Col Visentin</h3>
                         <p><strong>Quota:</strong> 1.763 m s.l.m.</p>
-                        <p><strong>Apertura:</strong> Annuale / Estiva</p>
+                        <p><strong>Apertura:</strong> <time datetime="2026-06">Giugno</time> – <time datetime="2026-09">Settembre</time></p>
                         <p><strong>Specialità:</strong> Spezzatino di capriolo e polenta</p>
-                        <p class="info-label">info</p>
+                        <details>
+                            <summary class="info-label">info</summary>
+                            <p><strong>Stagionalità:</strong> Apertura estiva e weekend su prenotazione (<time datetime="08:30">08:30</time> – <time datetime="18:00">18:00</time>)</p>
+                            <address>
+                                Cima Col Visentin, 32100 Belluno (BL)<br>
+                                Tel: <a href="tel:+39043727110">+39 0437 27110</a> / <a href="tel:+393483350750">+39 348 3350750</a><br>
+                                Sito: <a href="https://www.rifugiocolvisentin.net" target="_blank" rel="noopener">www.rifugiocolvisentin.net</a>
+                            </address>
+                        </details>
                     </article>
 
-                    <!-- RIFUGIO 2 -->
                     <article class="scheda-rifugio-custom">
                         <h3>Rifugio Bristot</h3>
                         <p><strong>Quota:</strong> 1.616 m s.l.m.</p>
-                        <p><strong>Apertura:</strong> Stagionale</p>
+                        <p><strong>Apertura:</strong> <time datetime="2026-06">Giugno</time> – <time datetime="2026-09">Settembre</time></p>
                         <p><strong>Specialità:</strong> Gnocchi di malga con ricotta</p>
-                        <p class="info-label">info</p>
+                        <details>
+                            <summary class="info-label">info</summary>
+                            <p><strong>Stagionalità:</strong> Estate e stagione sciistica <time datetime="2026-12">Dicembre</time> – <time datetime="2027-03">Marzo</time> (<time datetime="08:30">08:30</time> – <time datetime="17:30">17:30</time>)</p>
+                            <address>
+                                Località Col Toront, 32100 Belluno (BL)<br>
+                                Tel: <a href="tel:+390437908174">+39 0437 908174</a> / <a href="tel:+393389553434">+39 338 9553434</a><br>
+                                Email: <a href="mailto:rif.bristot@gmail.com">rif.bristot@gmail.com</a>
+                            </address>
+                        </details>
                     </article>
 
-                    <!-- RIFUGIO 3 -->
                     <article class="scheda-rifugio-custom">
                         <h3>Rifugio Brigata Cadore</h3>
-                        <p><strong>Quota:</strong> 1.617 m s.l.m.</p>
-                        <p><strong>Apertura:</strong> Giugno – Ottobre</p>
+                        <p><strong>Quota:</strong> 1.615 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> <time datetime="2026-06">Giugno</time> – <time datetime="2026-10">Ottobre</time></p>
                         <p><strong>Specialità:</strong> Canederli in brodo</p>
-                        <p class="info-label">info</p>
+                        <details>
+                            <summary class="info-label">info</summary>
+                            <p><strong>Stagionalità:</strong> Apertura stagionale (<time datetime="08:30">08:30</time> – <time datetime="18:00">18:00</time>)</p>
+                            <address>
+                                Località Faverghera, 32100 Belluno (BL)<br>
+                                Tel: <a href="tel:+390437908159">+39 0437 908159</a>
+                            </address>
+                        </details>
                     </article>
 
-                    <!-- RIFUGIO 4 -->
                     <article class="scheda-rifugio-custom">
                         <h3>Malga Faverghera</h3>
-                        <p><strong>Quota:</strong> 1.510 m s.l.m.</p>
-                        <p><strong>Apertura:</strong> Giugno – Settembre</p>
+                        <p><strong>Quota:</strong> 1.550 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> <time datetime="2026-06">Giugno</time> – <time datetime="2026-09">Settembre</time></p>
                         <p><strong>Specialità:</strong> Tosella alla piastra</p>
-                        <p class="info-label">info</p>
+                        <details>
+                            <summary class="info-label">info</summary>
+                            <p><strong>Orari alpeggio:</strong> <time datetime="09:00">09:00</time> – <time datetime="17:30">17:30</time></p>
+                            <address>
+                                Località Faverghera, 32100 Belluno (BL)<br>
+                                Agriturismo d'alpeggio stagionale (contatto diretto in malga)
+                            </address>
+                        </details>
                     </article>
 
-                    <!-- RIFUGIO 5 -->
                     <article class="scheda-rifugio-custom">
                         <h3>Malga Toront</h3>
-                        <p><strong>Quota:</strong> 1.450 m s.l.m.</p>
-                        <p><strong>Apertura:</strong> Maggio – Settembre</p>
+                        <p><strong>Quota:</strong> 1.400 m s.l.m.</p>
+                        <p><strong>Apertura:</strong> <time datetime="2026-05">Maggio</time> – <time datetime="2026-09">Settembre</time></p>
                         <p><strong>Specialità:</strong> Formaggio Schiz e porcini</p>
-                        <p class="info-label">info</p>
+                        <details>
+                            <summary class="info-label">info</summary>
+                            <p><strong>Orari alpeggio:</strong> <time datetime="09:00">09:00</time> – <time datetime="18:00">18:00</time></p>
+                            <address>
+                                Località Col Toront, 32100 Belluno (BL)<br>
+                                Agriturismo d'alpeggio stagionale (contatto diretto in malga)
+                            </address>
+                        </details>
                     </article>
 
-                    <!-- RIFUGIO 6 -->
                     <article class="scheda-rifugio-custom">
                         <h3>Ristoro La Grava</h3>
                         <p><strong>Quota:</strong> 1.200 m s.l.m.</p>
-                        <p><strong>Apertura:</strong> Stagionale</p>
+                        <p><strong>Apertura:</strong> <time datetime="2026-06">Giugno</time> – <time datetime="2026-09">Settembre</time></p>
                         <p><strong>Specialità:</strong> Pastin bellunese alla piastra</p>
-                        <p class="info-label">info</p>
+                        <details>
+                            <summary class="info-label">info</summary>
+                            <p><strong>Stagionalità:</strong> Estate e inverno <time datetime="2026-12">Dicembre</time> – <time datetime="2027-03">Marzo</time> (<time datetime="09:30">09:30</time> – <time datetime="17:00">17:00</time>)</p>
+                            <address>
+                                Località La Grava, 32100 Belluno (BL)<br>
+                                Tel: <a href="tel:+393396730198">+39 339 6730198</a><br>
+                                Email: <a href="mailto:sittalagrava@alice.it">sittalagrava@alice.it</a>
+                            </address>
+                        </details>
                     </article>
-                </nav>
+                </section>
             </section>
         </section>
 
@@ -260,32 +312,4 @@
     </main>
 
     <footer>
-        <section aria-labelledby="titolo-footer-rifugi">
-            <h2 id="titolo-footer-rifugi">Riferimenti Tecnici e Contatti Rifugi</h2>
-            <article>
-                <h3>Feature Team 3 - Rifugi</h3>
-                <p>Ultima verifica orari d'alpeggio: <time datetime="2026-10-13">13 ottobre 2026</time>.</p>
-                <p>Classe 5ITB - Progetto GPOI Nevegal.</p>
-            </article>
-            <article>
-                <h3>Guide Correlate</h3>
-                <nav aria-label="Navigazione secondaria del piè di pagina">
-                    <ul>
-                        <li><a href="sentieri.html">Sentieri</a></li>
-                        <li><a href="sport.html">Sport</a></li>
-                        <li><a href="info.html">Info Utili</a></li>
-                    </ul>
-                </nav>
-            </article>
-            <article>
-                <h3>Consorzio Alpe del Nevegal</h3>
-                <address>
-                    Piazzale del Nevegal<br>
-                    32100 Belluno (BL)<br>
-                    Email: ristoro@nevegal.example.it
-                </address>
-            </article>
-        </section>
-    </footer>
-</body>
-</html>
+        <section aria-labelledby="titolo-footer-rif
