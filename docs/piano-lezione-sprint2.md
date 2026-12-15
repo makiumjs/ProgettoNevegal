@@ -27,9 +27,9 @@ Passaggio ufficiale allo **Sprint 2: Design System, Dati Strutturati & Immagini*
 
 | Feature Team | Pagina & Branch | Nuovo Scrum Master (Sprint 2) | Altri Componenti & Ruolo Assegnato |
 | :--- | :--- | :--- | :--- |
-| **Team 1 — Sentieri** | `sentieri.html`<br>`team-1/sentieri` | **Emanuele Borra** *(SM & QA)* | • **Cristian Piccoli** *(Product Specialist)*<br>• **Enrico De Simoi** *(Core Developer)* |
-| **Team 2 — Sport** | `sport.html`<br>`team-2/sport` | **Davide Gaio** *(SM & Content Lead)* | • **Tommaso Cortina** *(Product Specialist)*<br>• **Luca D'Incau** *(Core Developer)*<br>• **Giovanna David** *(Core Developer & QA)* |
-| **Team 3 — Rifugi** | `rifugi.html`<br>`team-3/rifugi` | **Francesco Bonetto** *(SM & Content Lead)* | • **Kevin Curto** *(Core Developer & QA)*<br>• **Cristina Ye** *(Core Developer & QA)* |
+| **Team 1 — Sentieri** | `sentieri.html`<br>`team-1/sentieri` | **Cristian Piccoli** *(SM & QA)* | • **Emanuele Borra** *(Product Specialist)*<br>• **Enrico De Simoi** *(Core Developer)* |
+| **Team 2 — Sport** | `sport.html`<br>`team-2/sport` | **Giovanna David** *(SM & Content Lead)* | • **Tommaso Cortina** *(Product Specialist)*<br>• **Luca D'Incau** *(Core Developer)*<br>• **Davide Gaio** *(Core Developer & QA)* |
+| **Team 3 — Rifugi** | `rifugi.html`<br>`team-3/rifugi` | **Kevin Curto** *(SM & Content Lead)* | • **Francesco Bonetto** *(Core Developer & QA)*<br>• **Cristina Ye** *(Core Developer & QA)* |
 
 *(Nota: la pagina comune `info.html` è già consolidata su `main`; eventuali miglioramenti grafici o fotografici saranno coordinati collegialmente).*
 
@@ -39,7 +39,7 @@ Passaggio ufficiale allo **Sprint 2: Design System, Dati Strutturati & Immagini*
 
 | Tempo | Fase | Attività Principali |
 | :---: | :--- | :--- |
-| **0 – 15 min** | **Kick-off & Passaggio di Consegne** | Annuncio rotazione ruoli alla LIM. I nuovi SM (Borra, Gaio, Bonetto) aprono le Issue di Sprint 2 e le spostano in *In Progress*. |
+| **0 – 15 min** | **Kick-off & Passaggio di Consegne** | Annuncio rotazione ruoli alla LIM. I nuovi SM (Piccoli, David, Curto) aprono le Issue di Sprint 2 e le spostano in *In Progress*. |
 | **15 – 35 min** | **Sprint 2 Planning & Ricerca Media** | Selezione foto reali del Nevegal (sentieri CAI, bike park/piste, rifugi/piatti tipici), rinomina in `kebab-case` in `img/` e progettazione `<dl>`. |
 | **35 – 95 min** | **Sviluppo Concorrente nei Team** | Codifica di `<figure>`, `<figcaption>`, `alt` descrittivi, `<dl>` e tabelle dati complete nel rispetto di HTML5 puro. |
 | **95 – 110 min** | **Quality Gate & Commit** | Controllo locale anti-div (`grep -rnE '<(div|span)' *.html`), verifica `width`/`height` sulle immagini e push sui branch `feature/*` / `team-X/*`. |

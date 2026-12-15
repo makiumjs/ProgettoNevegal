@@ -28,8 +28,8 @@ All'interno di ciascun team, i componenti ruotano le responsabilità a ogni Spri
 
 | Studente | Sprint 1 (Ott - Nov) | Sprint 2 (Nov - Dic) | Sprint 3 (Gen - Feb) | Sprint 4 (Feb - Mar) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Cristian Piccoli** | **Scrum Master & Lead Dev** | Product Specialist | QA & Accessibilità | Scrum Master & Release Mgr |
-| **Emanuele Borra** | QA & Data Specialist | **Scrum Master & QA** | Core Developer | Product Specialist |
+| **Cristian Piccoli** | **Scrum Master & Lead Dev** | **Scrum Master & QA** | QA & Accessibilità | Scrum Master & Release Mgr |
+| **Emanuele Borra** | QA & Data Specialist | Product Specialist | Core Developer | Product Specialist |
 | **Enrico De Simoi** | Product & Content Specialist | Core Developer | **Scrum Master & Content Lead** | QA & Accessibilità |
 
 ---
@@ -40,8 +40,8 @@ All'interno di ciascun team, i componenti ruotano le responsabilità a ogni Spri
 | Studente | Sprint 1 (Ott - Nov) | Sprint 2 (Nov - Dic) | Sprint 3 (Gen - Feb) | Sprint 4 (Feb - Mar) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tommaso Cortina** | **Scrum Master & Lead Dev** | Product Specialist | QA & Accessibilità | Scrum Master & Release Mgr |
-| **Giovanna David** | **Product & Content Lead** | Core Developer & QA | **Scrum Master & Content Lead** | QA & Accessibilità |
-| **Davide Gaio** | Product & Content Specialist | **Scrum Master & Content Lead** | Core Developer | QA & Accessibilità |
+| **Giovanna David** | **Product & Content Lead** | **Scrum Master & Content Lead** | **Scrum Master & Content Lead** | QA & Accessibilità |
+| **Davide Gaio** | Product & Content Specialist | Core Developer & QA | Core Developer | QA & Accessibilità |
 | **Luca D'Incau** | QA & Code Reviewer | Core Developer | **Scrum Master & QA** | Product Specialist |
 
 ---
@@ -51,8 +51,8 @@ All'interno di ciascun team, i componenti ruotano le responsabilità a ogni Spri
 
 | Studente | Sprint 1 (Ott - Nov) | Sprint 2 (Nov - Dic) | Sprint 3 (Gen - Feb) | Sprint 4 (Feb - Mar) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Kevin Curto** | **Scrum Master & Content Lead** | Core Developer & QA | **Scrum Master & Content Lead** | Core Developer & QA |
-| **Francesco Bonetto** | Core Developer & QA | **Scrum Master & Content Lead** | Core Developer & QA | **Scrum Master & Content Lead** |
+| **Kevin Curto** | **Scrum Master & Content Lead** | **Scrum Master & Content Lead** | **Scrum Master & Content Lead** | Core Developer & QA |
+| **Francesco Bonetto** | Core Developer & QA | Core Developer & QA | Core Developer & QA | **Scrum Master & Content Lead** |
 | **Cristina Ye** | **Lead Developer & QA** | Core Developer & QA | **Scrum Master & QA** | Core Developer & QA |
 
 ---
